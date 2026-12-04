@@ -1,0 +1,32 @@
+# Jupyter Notebook geçici dosyaları
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python derleme ve önbellek dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Sanal ortamlar ve ortam değişkenleri
+.venv/
+venv/
+env/
+.env
+
+# Editör ve IDE ayarları
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# İşletim sistemi ve geçici dosyalar
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Teslim arşivleri
+*.zip
+*.rar
