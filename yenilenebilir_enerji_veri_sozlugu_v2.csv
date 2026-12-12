@@ -1,0 +1,18 @@
+﻿Sutun,Veri_Tipi,Aciklama,Birim
+tarih,datetime64[ns],Gözlemin tarihi,Tarih
+saat,int64,Gözlemin saat bilgisi (0–23),Saat
+toplam_uretim_mw,float64,"Toplam üretim, saatlik ortalama güç",MW
+gunes_mw,float64,Düzeltilmiş güneş üretimi,MW
+ruzgar_mw,float64,Rüzgâr üretimi,MW
+barajli_hes_mw,float64,Barajlı HES üretimi,MW
+akarsu_mw,float64,Akarsu HES üretimi,MW
+jeotermal_mw,float64,Jeotermal üretim,MW
+biyokutle_mw,float64,Biyokütle üretimi,MW
+yenilenebilir_toplam_mw,float64,Altı yenilenebilir kaynağın toplamı,MW
+tuketim_mwh,float64,Saatlik elektrik tüketimi,MWh
+yenilenebilir_tuketim_orani_yuzde,float64,Yenilenebilir üretimin tüketime sayısal oranı; 1 saat eşdeğeri varsayılır,%
+uretim_tuketim_farki_saatlik_mwh,float64,Toplam üretim ile tüketimin sayısal farkı; fiziksel açık değildir,"MWh, 1 saat eşdeğeri"
+gunes_ham_mw,float64,Düzeltilmeden önceki güneş değeri,MW
+yenilenebilir_pay_yuzde,float64,Yenilenebilir toplamın genel üretim içindeki payı,%
+yil,int32,Tarihten türetilen yıl,Yıl
+aykiri_deger_mi,bool,IQR sınırları dışında kalan gözlem,True/False
