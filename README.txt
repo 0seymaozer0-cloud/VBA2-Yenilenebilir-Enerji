@@ -21,3 +21,5 @@ EnerjiVeri üretim arşivi: https://enerjiveri.com/elektrik/uretim-tarihce/
 EnerjiVeri tüketim arşivi: https://enerjiveri.com/elektrik/tuketim-tarihce/
 Saatlik veriler EnerjiVeri platformundan derlenmiştir. EPİAŞ ile bütün alanların bağımsız olarak birebir doğrulandığı iddia edilmemektedir.
 2026 karşılaştırması Ocak–Ekim eş dönemleri üzerinden yapılmıştır.
+
+Commit gecmisi temiz tutulmasi icin temizlendi, diger branchlere alinan yedekler ve testler uzerinden kontrol edilebilinir.
