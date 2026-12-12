@@ -16,6 +16,9 @@ jupyter notebook
 komutlarını çalıştırınız. Grup12_VBA207_Proje.ipynb dosyasını açıp çekirdeği yeniden başlatarak tüm hücreleri çalıştırınız (Restart & Run All).
 Notebook ham CSV dosyasını aynı klasörden okur; temiz CSV ve veri sözlüğünü yeniden oluşturur.
 
+## Proje Bağlantısı
+
+[GitHub – Yenilenebilir Enerji Veri Analizi Projesi](https://github.com/0seymaozer0-cloud/VBA2-Yenilenebilir-Enerji)
 VERİ KAYNAĞI
 EnerjiVeri üretim arşivi: https://enerjiveri.com/elektrik/uretim-tarihce/
 EnerjiVeri tüketim arşivi: https://enerjiveri.com/elektrik/tuketim-tarihce/
